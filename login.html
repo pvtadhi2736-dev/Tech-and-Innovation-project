@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login - TechNova</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="page-auth">
+  <main class="auth-shell">
+    <div class="auth-card" data-aos="fade-up">
+      <h1>TechNova Login</h1>
+      <p>Access your student dashboard. If you are new, create a free account first.</p>
+      <form id="login-form">
+        <label for="login-user">Username or Email</label>
+        <input type="text" id="login-user" placeholder="Enter username or email" required>
+        <label for="login-password">Password</label>
+        <input type="password" id="login-password" placeholder="Enter password" required>
+        <button type="submit" class="btn primary">Login</button>
+      </form>
+      <p class="auth-note">Don't have an account? <a href="signup.html">Sign up here</a></p>
+    </div>
+  </main>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
